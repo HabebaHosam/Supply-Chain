@@ -1,0 +1,13 @@
+TransportID,Transportation_Mode,Route
+1,Road,Route B
+2,Air,Route C
+3,Rail,Route A
+4,Air,Route A
+5,Road,Route A
+6,Sea,Route A
+7,Road,Route C
+8,Sea,Route B
+9,Rail,Route B
+10,Air,Route B
+11,Rail,Route C
+12,Sea,Route C
